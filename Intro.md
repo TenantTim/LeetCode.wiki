@@ -1,0 +1,1 @@
+This wiki is purely for interviews. Interesting puzzles/solutions/knowledge will be gathered.
